@@ -6,7 +6,7 @@ certifi==2026.11.20
 cfgv==3.5.0
 click==8.5.1
 coverage==7.18.0
-distlib==0.4.4
+distlib==0.4.5
 fastapi==0.165.2
 filelock==4.3.3
 git-filter-repo==2.47.0
